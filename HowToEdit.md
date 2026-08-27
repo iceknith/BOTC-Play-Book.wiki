@@ -24,7 +24,9 @@ If you plan to contribute heavily to this project, and you don't mind taking som
 
 # Format
 
-*Currently work in progress, might not be completly up to date*
+*This section is currently work in progress, it might not be completly up to date*
+
+## Structure
 
 The pages are stored as [markdown](https://markdown.org/basics/) files.
 Every described script is stored in the `scripts/` directory of the wiki and named after the script it describes,
@@ -49,5 +51,21 @@ Description & general discussion
     - sub-option 2: what to do
 - ...
 ```
+(Every option/sub option doesn't need to be mutually exclusive)
+
 
 For a more concrete example, please check out the [Trouble Brewing page](TroubleBrewing)
+
+## Used lexic
+
+To be more concise, we use abreviations, you can see them in detail here:
+
+- `nX` : night X
+- `dX` : day X
+- `i=` : obtained info equals
+- `CI` : Claim information
+- `CR` : Claim role
+- `EC` : False Claim
+- `FC` : False Claim
+- `PbC` : Public Claim
+- `PvC` : Public Claim
