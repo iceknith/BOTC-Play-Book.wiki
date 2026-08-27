@@ -1,7 +1,9 @@
 # How to edit
+[[HowToEdit|Format]]
+[[HowToEdit|Contributing]]
 
 # Official Scripts
-1. [Trouble Brewing](./scripts/TroubleBrewing)
+[Trouble Brewing](scripts/TroubleBrewing.md)
 
 
 # Custom Scripts
