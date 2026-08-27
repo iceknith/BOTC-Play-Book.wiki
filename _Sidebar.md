@@ -1,6 +1,6 @@
 # How to edit
 [[HowToEdit|Format]]
-[[HowToEdit|Contributing]]
+[[HowToEdit]]
 
 # Official Scripts
 [Trouble Brewing](scripts/TroubleBrewing.md)
