@@ -26,8 +26,11 @@ If you plan to contribute heavily to this project, and you don't mind taking som
 
 *Currently work in progress, might not be completly up to date*
 
-Every described script is stored in the `scripts/` directory of the wiki.
-Its name is the name of the script.
+The pages are stored as [markdown](https://markdown.org/basics/) files.
+Every described script is stored in the `scripts/` directory of the wiki and named after the script it describes,
+(which to my knowledge you can't be done while editing via browser, so please while creating files consider [editing locally](HowToEdit#editing-locally)).
+
+Here is the general structure used:
 ```NameOfTheScript.md
 # Name of the script - Creator name
 [link to the script json]
@@ -47,4 +50,4 @@ Description & general discussion
 - ...
 ```
 
-For more concrete example, please check out the [Trouble Brewing page](TroubleBrewing)
+For a more concrete example, please check out the [Trouble Brewing page](TroubleBrewing)
