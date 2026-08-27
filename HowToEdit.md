@@ -1,3 +1,50 @@
 # Contributing
 
+## Editing via browser
+
+This is the quickest (and also dirtyest, sadly) way to edit the play book.
+If you plan to contribute heavily to the project, please consider reading the [editing locally](HowToEdit##Editing%20locally) section.
+
+But if this is not your case, here is how you can contribute to the project via your browser.
+
+1. Sign in/Log in GitHub
+2. Navigate to the page you want to edit
+3. Click on the `Edit` button on the top right
+4. Edit while following the [format guidelines](HowToEdit#Format)
+
+## Editing locally
+
+If you plan to contribute heavily to this project, and you don't mind taking some time to set up a workflow, this is the way to go.
+
+1. Clone the wiki repo: `https://github.com/iceknith/BOTC-Play-Book.wiki.git` 
+    (If you don't know how to do it, consider reading [this guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
+2. Make the changes locally, while following the [format guidelines](HowToEdit#Format), using your favorite markdown editor (Vim, Neovim, Obsidian, VSCodium, ...)
+3. Commit and push
+    (If you don't know how to do it, consider reading [this guide](https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository))
+
 # Format
+
+*Currently work in progress, might not be completly up to date*
+
+Every described script is stored in the `scripts/` directory of the wiki.
+Its name is the name of the script.
+```NameOfTheScript.md
+# Name of the script - Creator name
+[link to the script json]
+
+---
+
+Description & general discussion
+
+---
+
+- option 1 (often role category):
+    - 90: sub-option 1 90% likely
+    - 10: sub-option 2 10% likely
+- option 2:
+    - sub-option 1: what to do
+    - sub-option 2: what to do
+- ...
+```
+
+For more concrete example, please check out the [Trouble Brewing page](TroubleBrewing)
