@@ -3,7 +3,7 @@
 ## Editing via browser
 
 This is the quickest (and also dirtyest, sadly) way to edit the play book.
-If you plan to contribute heavily to the project, please consider reading the [editing locally](HowToEdit##Editing%20locally) section.
+If you plan to contribute heavily to the project, please consider reading the [editing locally](HowToEdit#editing-locally) section.
 
 But if this is not your case, here is how you can contribute to the project via your browser.
 
