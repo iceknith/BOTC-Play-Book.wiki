@@ -1,8 +1,10 @@
 # How to edit
-[Heyyy](HowToEdit#Contributing)
+[Contributing](HowToEdit#Contributing)
+[Format](HowToEdit#Format)
 
 # Official Scripts
-[Trouble Brewing](scripts/TroubleBrewing.md)
-
+[Trouble Brewing](TroubleBrewing)
+[Bad Moon Rising](BadMoonRising)
+[Sects and Violets](SectsAndViolets)
 
 # Custom Scripts

@@ -1,3 +1,3 @@
-# Format
-
 # Contributing
+
+# Format
