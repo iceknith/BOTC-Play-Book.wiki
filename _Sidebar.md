@@ -1,5 +1,5 @@
 # How to edit
-[Heyyy](HowToEdit)
+[Heyyy](HowToEdit#Contributing)
 
 # Official Scripts
 [Trouble Brewing](scripts/TroubleBrewing.md)
